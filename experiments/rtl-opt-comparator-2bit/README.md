@@ -4,7 +4,7 @@
 
 ## 运行
 
-从 `rtl-explorer` 目录运行这条命令。
+从 `RTL-EXPLORER` 目录运行这条命令。
 
 ```bash
 ./experiments/rtl-opt-comparator-2bit/run.sh

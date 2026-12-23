@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>从一行加法，读懂数字电路｜零基础交互实验 · RTL Explorer</title>
+<title>从一行加法，读懂数字电路｜零基础交互实验 · RTL-EXPLORER</title>
 <style>
 :root{--page:#f5f5ef;--paper:#fffefa;--ink:#182f2e;--dim:#526865;--line:#d7dfd9;--teal:#006855;--mint:#e1f2ea;--orange:#b34b15;--peach:#fff0de;--red:#ad3638;--lav:#e9edfa;--blue:#3855a1;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--rail:212px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}button,input{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer;background:var(--paper);color:var(--ink);border:1px solid #c7d2cd;border-radius:9px;padding:8px 14px;line-height:1.55;font-weight:550;transition:.15s}button:hover{border-color:var(--teal);color:var(--teal)}button[aria-pressed=true],button.primary{background:var(--teal);color:white;border-color:var(--teal)}:focus-visible{outline:3px solid #e9974a;outline-offset:3px}a{color:var(--teal);text-underline-offset:4px}
@@ -69,7 +69,7 @@ dialog dl{padding:0 20px 12px}dialog dt{font:600 15px/1.6 var(--mono);color:var(
 </style>
 </head>
 <body id="top">
-<header><div class="top"><a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="10" fill="#006855"/><path d="M6 22h6V12h7v10h6V12h5" fill="none" stroke="#f6f8e8" stroke-width="2.6"/></svg>RTL Explorer</a><div class="row"><span class="over">DIGITAL DESIGN　 /　 01</span><button id="openTerms" aria-haspopup="dialog">术语速查</button></div></div><div id="progress"></div></header>
+<header><div class="top"><a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="10" fill="#006855"/><path d="M6 22h6V12h7v10h6V12h5" fill="none" stroke="#f6f8e8" stroke-width="2.6"/></svg>RTL-EXPLORER</a><div class="row"><span class="over">DIGITAL DESIGN　 /　 01</span><button id="openTerms" aria-haspopup="dialog">术语速查</button></div></div><div id="progress"></div></header>
 <div class="layout">
 <aside>
 <div class="over">阅读路线</div>
@@ -378,14 +378,14 @@ vvp rtl.sim</pre><div data-file="tb.sv"></div><div data-file="rtl.log"></div></d
 </tbody></table>
 </details>
 
-<p>页面本身可以离线使用。仿真和 SAT 标签回放开发机的实跑结果，交互电路是逻辑演示，页面不会调用 EDA 程序。以下命令在 rtl-explorer 仓库根目录执行。默认从同层 RTL-OPT 的 Results/RTL-OPT_Yosys 读取 nangate45.lib。</p>
+<p>页面本身可以离线使用。仿真和 SAT 标签回放开发机的实跑结果，交互电路是逻辑演示，页面不会调用 EDA 程序。以下命令在 RTL-EXPLORER 仓库根目录执行。默认从同层 RTL-OPT 的 Results/RTL-OPT_Yosys 读取 nangate45.lib。</p>
 <pre>./experiments/registered-adder/run.sh
 # 将下行目录替换成 run.sh 打印的 Reports 路径
 ./experiments/registered-adder/contrast.sh build/registered-adder/run.XXXXXXXX</pre>
 <p class="evidence">第一条运行正常流程。第二条故意丢失进位、推迟输入、降低数据活动。第 3 节的共错、隐藏状态、时钟边沿和第 4 节的接线错误是额外实验，可展开对应日志查看源码和具体命令。SAT 日志仅展示判定和反例部分。</p>
 <details><summary>工具版本、校验值与可复现命令</summary><div data-file="provenance.txt"></div><div data-file="adder.v"></div><div data-file="rtl-proof.ys"></div><div data-file="run.sh"></div><div data-file="contrast.sh"></div></details>
 </section>
-<footer class="end">RTL Explorer　/　教学实验 01　·　单一工艺角的综合后估算　·　<a href="#top">返回开头 ↑</a></footer>
+<footer class="end">RTL-EXPLORER　/　教学实验 01　·　单一工艺角的综合后估算　·　<a href="#top">返回开头 ↑</a></footer>
 </main></div>
 <dialog id="gloss" aria-labelledby="glossTitle">
 <div class="controls"><h2 id="glossTitle">术语与单位速查</h2><button id="closeTerms">关闭 ×</button></div>

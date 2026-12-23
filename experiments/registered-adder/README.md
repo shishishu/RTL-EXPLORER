@@ -6,7 +6,7 @@
 
 ## 先跑，再拆开看
 
-在 `rtl-explorer` 根目录执行，工具安装与上游路径见[复现环境](../rtl-opt-suite/README.md)。本实验调用 `iverilog`、`vvp`、`yosys`、`yowasp-yosys`、`sta`。只从同层的 `RTL-OPT` 读取 `Results/RTL-OPT_Yosys/nangate45.lib`，可通过 `RTL_OPT_DIR` 改变上游位置。
+在 `RTL-EXPLORER` 根目录执行，工具安装与上游路径见[复现环境](../rtl-opt-suite/README.md)。本实验调用 `iverilog`、`vvp`、`yosys`、`yowasp-yosys`、`sta`。只从同层的 `RTL-OPT` 读取 `Results/RTL-OPT_Yosys/nangate45.lib`，可通过 `RTL_OPT_DIR` 改变上游位置。
 
 ```bash
 ./experiments/registered-adder/run.sh
