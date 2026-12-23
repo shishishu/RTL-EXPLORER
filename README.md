@@ -4,6 +4,10 @@
 
 **日常迭代推荐使用开源方案 `default + ordered`，无需商业软件。** 在本次测试的 6 种综合策略和 2 种分析条件中，这一组合与 Design Compiler（DC）存档的优化方向冲突最少。它适合初筛，仍可能漏掉在 DC 下表现更好的实现。
 
+## 按 IP 学习数字电路
+
+从[加法器学习笔记](ip/adder/README.md)开始，追踪一次加法从 RTL 到逻辑门、触发器和晶体管的实现。笔记区分已验证的结果与后续问题，包含离线交互教程和复现入口。后续模块统一收录到 [IP 索引](ip/README.md)。
+
 ## 日常迭代的评测流程
 
 **每个模块先测一次普通版，建立基线。** 固定接口和功能规格、工具版本、工艺库、时序目标、输入转换时间、输出负载及测试向量顺序。所有候选使用相同条件。条件变化时重测基线。
@@ -63,6 +67,7 @@ python3 experiments/rtl-opt-suite/evaluate_add_sub.py experiments/rtl-opt-suite/
 
 ## 实验与复现
 
+- [带输出寄存器的一位加法器入门](experiments/registered-adder/README.md) — 用 4 个标准单元读懂时钟采样、仿真、等价检查、综合、时序和功耗，再复现丢进位与时序违约。
 - [两位比较器](experiments/rtl-opt-comparator-2bit/README.md) — 穷举输入，分析专家版在不同综合工具下表现相反的原因。
 - [RTL-OPT 40 案例复现](experiments/rtl-opt-suite/README.md) — 工具版本、批量运行命令和逐题报告。
 - [开源综合策略校准](experiments/rtl-opt-suite/CALIBRATION.md) — 12 种配置的比较方法、LLM 筛选和复现命令。
